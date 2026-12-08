@@ -4,7 +4,7 @@
 <h1 align="center"> 🎮 PixelWorlds </h1>
 <br>
 
-!-----------------------------------------------------
+![-----------------------------------------------------](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png)
 
 <h2 id="table-of-contents">Table of Contents</h2>
 
@@ -19,7 +19,7 @@
 <li><a href="#team">Участници</a></li>
 </details>
 
-!-----------------------------------------------------
+![-----------------------------------------------------](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png)
 
 <h2 id="description">Описание на проекта</h2>
 
@@ -35,7 +35,7 @@ PixelWorlds е 2D Pixel Art игра за Windows PC, разработвана �
 
 </p>
 
-!-----------------------------------------------------
+![-----------------------------------------------------](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png)
 
 <h2 id="current-status">Текущо състояние</h2>
 
@@ -67,7 +67,7 @@ AI поведение на противниците – преследване �
 
 </p>
 
-!-----------------------------------------------------
+![-----------------------------------------------------](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png)
 
 <h2 id="functionalities">Планирани функционалности</h2>
 
@@ -96,7 +96,7 @@ AI поведение на противниците.
 Статистика и класация (Leaderboard).
 Допълнителни игрови настройки.
 
-!-----------------------------------------------------
+![-----------------------------------------------------](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png)
 
 <h2 id="technologies">Използвани технологии</h2>
 
@@ -106,7 +106,7 @@ Windows PC: Целева платформа.
 GitHub: Съхранение на проекта и съвместна работа.
 PixelLabs: Изработка на изображения.
 
-!-----------------------------------------------------
+![-----------------------------------------------------](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png)
 
 <h2 id="documentation">Документация</h2>
 
@@ -116,7 +116,7 @@ MVP.md – минимална работеща версия и обхват на
 BUGS.md – описание на известните проблеми и тяхното състояние.
 Screenshots – снимки от реалното изпълнение и разработката на проекта.
 
-!-----------------------------------------------------
+![-----------------------------------------------------](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png)
 
 <h2 id="starting">Стартиране на проекта</h2>
 
@@ -131,7 +131,7 @@ git clone https://github.com/Hazar617/PixelWorlds.git
 Отворете тестовата сцена SampleScene от Unity Editor.
 Натиснете Play, за да стартирате играта.
 
-!-----------------------------------------------------
+![-----------------------------------------------------](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png)
 
 <h2 id="team">Участници</h2>
 
@@ -145,7 +145,7 @@ git clone https://github.com/Hazar617/PixelWorlds.git
 
 </p>
 
-!-----------------------------------------------------
+![-----------------------------------------------------](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png)
 
 <h2 align="center"> Благодарим, че разгледахте PixelWorlds! ❤️ </h2>
 
